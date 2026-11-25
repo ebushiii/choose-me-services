@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Christmas Ornament | Choose Me Services</title>
+<meta name="description" content="The official Malika Edwards cartoon Christmas ornament from Choose Me Services. Clear acrylic with a scan-me QR code. Order by Dec 10.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://choosemeservices.com/ornament">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Malika Edwards on your tree">
+<meta property="og:description" content="The official Malika Edwards cartoon Christmas ornament from Choose Me Services. Clear acrylic with a scan-me QR code. Order by Dec 10.">
+<meta property="og:url" content="https://choosemeservices.com/ornament">
+<meta property="og:image" content="https://choosemeservices.com/malika-ornament.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Open Graph / social sharing -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+
+<style>
+  :root {
+    --navy: #11203a;
+    --navy-deep: #0b1626;
+    --gold: #c9a24b;
+    --gold-soft: #e4cb8c;
+    --cream: #f7f4ec;
+    --ink: #1c2433;
+    --muted: #5a6678;
+    --white: #ffffff;
+    --radius: 16px;
+    --shadow: 0 18px 50px rgba(11, 22, 38, 0.16);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: #fbfaf6;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.15; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Top bar ---------- */
+  .topbar {
+    background: var(--navy-deep);
+    color: var(--gold-soft);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    text-align: center;
+    padding: 9px 16px;
+    font-weight: 500;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background:
+      radial-gradient(1200px 500px at 80% -10%, rgba(201,162,75,0.20), transparent 60%),
+      linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: var(--white);
+    padding: 64px 0 76px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 22px 22px;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .brand-mark {
+    display: inline-flex; align-items: center; gap: 10px;
+    margin-bottom: 30px;
+  }
+  .seal {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 2px solid var(--gold);
+    display: grid; place-items: center;
+    font-family: 'Playfair Display', serif; font-weight: 800;
+    color: var(--gold-soft); font-size: 1.05rem;
+  }
+  .brand-name { font-weight: 700; letter-spacing: 0.05em; font-size: 0.95rem; text-transform: uppercase; color: var(--gold-soft); }
+  .hero h1 { font-size: clamp(2.3rem, 5.6vw, 3.7rem); font-weight: 800; max-width: 14ch; margin-bottom: 18px; }
+  .hero h1 .accent { color: var(--gold-soft); }
+  .hero p.lead { font-size: clamp(1.05rem, 2.3vw, 1.28rem); color: #d7deea; max-width: 52ch; margin-bottom: 34px; }
+
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 50px; align-items: center; position: relative; z-index: 1; }
+  .hero-photo { display: flex; justify-content: center; }
+  .hero-photo .frame-wrap {
+    position: relative; border-radius: 22px; padding: 0;
+    box-shadow: 0 26px 64px rgba(0,0,0,0.5);
+  }
+  .hero-photo img {
+    display: block; width: 100%; max-width: 370px; border-radius: 22px;
+    border: 1px solid rgba(201,162,75,0.55);
+    object-fit: cover;
+  }
+  .hero-photo .badge {
+    position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+    white-space: nowrap;
+    background: var(--gold); color: var(--navy-deep);
+    font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em;
+    padding: 8px 18px; border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  }
+  @media (max-width: 820px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+    .hero-photo { order: -1; }
+    .hero-photo img { max-width: 260px; }
+  }
+
+  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-weight: 600; font-size: 1.02rem;
+    padding: 15px 26px; border-radius: 999px;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary { background: var(--gold); color: var(--navy-deep); box-shadow: 0 10px 26px rgba(201,162,75,0.35); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(201,162,75,0.45); }
+  .btn-ghost { background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+  .btn-ghost:hover { background: rgba(255,255,255,0.15); transform: translateY(-2px); }
+
+  .trust-row { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 38px; }
+  .trust-row span { display: inline-flex; align-items: center; gap: 8px; font-size: 0.92rem; color: #c2cbda; }
+  .trust-row .dot { color: var(--gold-soft); font-size: 1.1rem; }
+
+  /* ---------- Section base ---------- */
+  section.block { padding: 70px 0; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.78rem; font-weight: 700; color: var(--gold); margin-bottom: 12px; }
+  .section-title { font-size: clamp(1.8rem, 3.6vw, 2.5rem); font-weight: 700; color: var(--navy); margin-bottom: 14px; }
+  .section-sub { color: var(--muted); max-width: 56ch; font-size: 1.05rem; }
+
+  /* ---------- Services ---------- */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 40px; }
+  .card {
+    background: var(--white); border: 1px solid #ece7d8;
+    border-radius: var(--radius); padding: 32px 28px;
+    box-shadow: 0 8px 24px rgba(17,32,58,0.05);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .card .ic {
+    width: 52px; height: 52px; border-radius: 14px;
+    background: linear-gradient(150deg, var(--navy), var(--navy-deep));
+    color: var(--gold-soft); display: grid; place-items: center;
+    font-size: 1.5rem; margin-bottom: 18px;
+  }
+  .card h3 { font-size: 1.3rem; color: var(--navy); margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 0.98rem; }
+
+  /* ---------- Why / value ---------- */
+  .why { background: var(--navy); color: #fff; }
+  .why .section-title { color: #fff; }
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 30px; margin-top: 40px; }
+  .why-item h3 { color: var(--gold-soft); font-size: 1.15rem; margin-bottom: 8px; font-family: 'Inter', sans-serif; font-weight: 700; }
+  .why-item p { color: #c2cbda; font-size: 0.96rem; }
+  .why-item .num { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--gold); display:block; margin-bottom: 6px; }
+
+  /* ---------- Service Area ---------- */
+  .svc { background: #fbfaf6; }
+  .svc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 38px; }
+  .svc-tier { background: #fff; border: 1px solid #ece7d8; border-radius: var(--radius); padding: 30px 28px; box-shadow: 0 8px 24px rgba(17,32,58,0.05); }
+  .svc-tier.primary { border: 1.5px solid var(--gold); box-shadow: 0 14px 36px rgba(201,162,75,0.16); }
+  .svc-tier .fee { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 2.1rem; color: var(--navy); line-height: 1; }
+  .svc-tier .fee span { font-size: 0.95rem; color: var(--muted); font-weight: 600; font-family: 'Inter', sans-serif; }
+  .svc-tier h3 { color: var(--navy); font-family: 'Inter', sans-serif; font-weight: 700; margin: 8px 0 10px; font-size: 1.1rem; }
+  .svc-tier p { color: var(--muted); font-size: 0.96rem; line-height: 1.58; }
+  .svc-note { margin-top: 22px; background: #fff7e6; border: 1px solid #f0e2bd; color: #7a6320; padding: 16px 20px; border-radius: 12px; font-size: 0.97rem; line-height: 1.55; }
+  .svc-map-wrap { margin-top: 30px; }
+  #svc-map { height: 360px; width: 100%; border-radius: var(--radius); border: 1px solid #e3ddcd; box-shadow: 0 8px 24px rgba(17,32,58,0.06); z-index: 0; }
+  .svc-map-cap { margin-top: 10px; font-size: 0.82rem; color: var(--muted); text-align: center; }
+  @media (max-width: 760px) { .svc-grid { grid-template-columns: 1fr; } #svc-map { height: 300px; } }
+
+  /* ---------- Team band ---------- */
+  .teamband-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 52px; align-items: center; }
+  .teamband-photo img { display: block; width: 100%; max-width: 420px; border-radius: 20px; border: 1px solid rgba(201,162,75,0.45); box-shadow: 0 22px 54px rgba(17,32,58,0.18); }
+  @media (max-width: 820px) {
+    .teamband-grid { grid-template-columns: 1fr; gap: 28px; }
+    .teamband-photo { text-align: center; }
+    .teamband-photo img { max-width: 320px; margin: 0 auto; }
+  }
+
+  /* ---------- Reviews ---------- */
+  .reviews { background: #fbfaf6; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-top: 40px; }
+  .review-card {
+    background: #fff; border: 1px solid #ece7d8; border-radius: var(--radius);
+    padding: 30px 28px; box-shadow: 0 8px 24px rgba(17,32,58,0.05);
+    display: flex; flex-direction: column;
+  }
+  .review-card.featured { border: 1.5px solid var(--gold); box-shadow: 0 16px 40px rgba(201,162,75,0.20); }
+  .stars { color: var(--gold); font-size: 1.05rem; letter-spacing: 3px; margin-bottom: 14px; }
+  .review-card .quote { color: var(--ink); font-size: 1rem; line-height: 1.62; flex-grow: 1; }
+  .review-author { margin-top: 20px; display: flex; align-items: center; gap: 11px; }
+  .review-author .av { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(150deg, var(--navy), var(--navy-deep)); color: var(--gold-soft); display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; }
+  .review-author .who { font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.25; }
+  .review-author .who small { display: block; font-weight: 500; color: var(--muted); font-size: 0.8rem; }
+  .review-author .verified { margin-left: auto; font-size: 0.72rem; color: #2e7d32; font-weight: 700; white-space: nowrap; }
+  .review-author .who a { color: var(--navy); text-decoration: none; border-bottom: 1px solid rgba(201,162,75,0.6); }
+  .review-author .who a:hover { color: var(--gold); }
+  .google-badge { display: inline-flex; align-items: center; gap: 12px; margin-top: 18px; background: #fff; border: 1px solid #e3ddcd; border-radius: 999px; padding: 10px 22px; box-shadow: 0 6px 18px rgba(17,32,58,0.06); }
+  .google-badge .gword { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 1.18rem; letter-spacing: -0.5px; }
+  .google-badge .b{color:#4285F4} .google-badge .r{color:#EA4335} .google-badge .y{color:#FBBC05} .google-badge .gr{color:#34A853}
+  .google-badge .gstars { color: var(--gold); letter-spacing: 2px; font-size: 1rem; }
+  .google-badge .rate { font-weight: 700; color: var(--navy); }
+  .google-badge .lbl { color: var(--muted); font-size: 0.85rem; }
+  .review-cta-row { margin-top: 30px; }
+  .btn-google { display: inline-flex; align-items: center; gap: 11px; background: var(--navy); color: #fff; font-weight: 600; font-size: 1rem; padding: 13px 26px; border-radius: 999px; transition: transform .15s ease, box-shadow .15s ease; box-shadow: 0 10px 26px rgba(17,32,58,0.18); }
+  .btn-google:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(17,32,58,0.26); }
+  .btn-google .g-ico { font-family: Arial, sans-serif; font-weight: 700; background: #fff; color: #4285F4; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 0.95rem; }
+
+  /* ---------- Hours ---------- */
+  .hours-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+  .hours-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 8px 24px rgba(17,32,58,0.06); border: 1px solid #ece7d8; }
+  .hours-table td { padding: 15px 22px; border-bottom: 1px solid #f0ece0; font-size: 1rem; }
+  .hours-table tr:last-child td { border-bottom: none; }
+  .hours-table td.day { font-weight: 600; color: var(--navy); }
+  .hours-table td.time { text-align: right; color: var(--muted); }
+  .hours-note { background: #fff7e6; border:1px solid #f0e2bd; color:#7a6320; padding: 16px 20px; border-radius: 12px; font-size: 0.95rem; margin-top: 18px; }
+
+  /* ---------- CTA band ---------- */
+  .cta-band { background: linear-gradient(150deg, var(--gold) 0%, #b88f3a 100%); color: var(--navy-deep); text-align: center; padding: 64px 0; }
+  .cta-band h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 14px; color: var(--navy-deep); }
+  .cta-band p { font-size: 1.1rem; margin-bottom: 28px; color: #3a2f12; }
+  .cta-band .btn-primary { background: var(--navy-deep); color: var(--gold-soft); box-shadow: 0 12px 30px rgba(11,22,38,0.3); }
+
+  /* ---------- Footer ---------- */
+  footer { background: var(--navy-deep); color: #aeb8c8; padding: 50px 0 34px; font-size: 0.92rem; }
+  footer .f-grid { display:flex; flex-wrap: wrap; justify-content: space-between; gap: 26px; align-items: flex-start; }
+  footer h4 { color: var(--gold-soft); font-family:'Inter',sans-serif; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; font-size:0.82rem; margin-bottom: 12px; }
+  footer a:hover { color: #fff; }
+  footer .f-contact a { display:block; margin-bottom: 6px; }
+  .f-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 34px; padding-top: 18px; text-align:center; font-size: 0.82rem; color:#7e8aa0; }
+  .badge-owned { display:inline-block; background: rgba(201,162,75,0.16); color: var(--gold-soft); border:1px solid rgba(201,162,75,0.4); padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight:600; margin-top: 10px; }
+
+  @media (max-width: 760px) {
+    .hours-wrap { grid-template-columns: 1fr; gap: 24px; }
+    .hero { padding: 48px 0 60px; }
+  }
+</style>
+<style>:root{--o-line:rgba(17,32,58,.12);--o-accent:var(--gold);--o-accent-ink:var(--navy-deep);--o-band:var(--navy);--o-band-fg:#d9dfeb;--o-band-head:#fff;--o-kick-dark:var(--gold-soft);--o-card:var(--navy-deep);--o-card-fg:#aeb8c8;--o-card-line:rgba(255,255,255,.12);--o-card-head:#fff;--o-card-muted:#aeb8c8;--o-disp:'Playfair Display',Georgia,serif;--o-body:'Inter',system-ui,sans-serif}
+.orn-hero{padding-block:clamp(40px,6vw,88px)}
+.orn-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.orn-grid h1{margin:14px 0 18px}
+.orn-grid .orn-lede{max-width:56ch}
+.orn-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.orn-tag{display:inline-block;background:#9e1b22;color:#fff;font-weight:700;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.orn-img{display:block;width:100%;max-width:520px;height:auto;margin-inline:auto;border-radius:10px;box-shadow:0 0 0 1px var(--o-line),0 30px 80px rgba(0,0,0,.28)}
+.orn-sec{padding-block:clamp(56px,8vw,104px)}
+.orn-order{background:var(--o-band);color:var(--o-band-fg)}
+.orn-order h2,.orn-order h3{color:var(--o-band-head)}
+.orn-order .orn-kick{color:var(--o-kick-dark)}
+.orn-kick{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--o-accent);margin:0 0 12px}
+.orn-packs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.orn-pack{background:var(--o-card);color:var(--o-card-fg);border:1px solid var(--o-card-line);border-radius:10px;padding:26px 22px;display:grid;gap:12px;align-content:start;position:relative}
+.orn-pack{grid-template-rows:auto 1fr auto}.orn-pack h3{margin:0;color:var(--o-card-head)}.orn-sec h2{margin:0 0 14px}
+.orn-pack.best{border-color:var(--o-accent);box-shadow:0 0 0 1px var(--o-accent)}
+.orn-pack.best::before{content:"Most popular";position:absolute;top:-11px;left:20px;background:var(--o-accent);color:var(--o-accent-ink);font-weight:700;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.orn-amt{font-family:var(--o-disp);font-size:2.6rem;line-height:1;color:var(--o-card-head)}
+.orn-amt small{display:block;font-family:var(--o-body);font-size:.85rem;color:var(--o-card-muted);margin-top:6px;letter-spacing:0;text-transform:none}
+.orn-pack .orn-btn{margin-top:4px;text-align:center;justify-content:center}
+.orn-fine{opacity:.8;font-size:.92rem;margin-top:22px}
+.orn-own{text-align:center}
+.orn-own .orn-lede{margin-inline:auto;max-width:56ch}
+.orn-own .orn-btns{justify-content:center}
+@media (max-width:900px){.orn-grid{grid-template-columns:1fr}.orn-packs{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.orn-packs{grid-template-columns:1fr}}
+.orn-bar{background:var(--navy-deep);padding:14px 0}.orn-barin{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.orn-back{color:var(--gold-soft);text-decoration:none;font-weight:600}.orn-page{background:var(--cream)}.orn-page h1,.orn-page h2{font-family:'Playfair Display',Georgia,serif;color:var(--navy)}.orn-page h1{font-size:clamp(42px,6.5vw,76px);line-height:1.05}.orn-page h1 .accent{color:var(--gold)}.orn-page h2{font-size:clamp(32px,4.5vw,50px)}.orn-order h2{color:#fff}.orn-lede{color:var(--muted);font-size:1.1rem}.orn-order .orn-lede,.orn-order .orn-fine{color:#d9dfeb}.orn-kick{color:var(--gold)}.orn-own{background:#fff}.orn-page .btn-ghost{color:var(--navy);border-color:rgba(17,32,58,.3);background:transparent}.orn-order .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3)}</style>
+</head>
+<body>
+<div class="topbar">📍 Serving Chicagoland &amp; the South Side &nbsp;•&nbsp; Mobile Notary — I Come to You</div>
+<div class="orn-bar"><div class="wrap orn-barin"><a class="brand-mark" href="/" style="text-decoration:none;margin:0"><div class="seal">CM</div><div class="brand-name">Choose Me Services</div></a><a class="orn-back" href="/">&larr; Back to home</a></div></div>
+<main id="main" class="orn-page">
+<section class="orn-hero"><div class="wrap orn-grid"><div><span class="orn-tag">Christmas 2026 &middot; Order by Dec 10</span><h1>Malika Edwards <span class="accent">on your tree.</span></h1><p class="orn-lede ">Malika Edwards, braids and blazer and all, on a Christmas ornament. Clear acrylic, cut to shape, with a red ribbon and a scan-me QR code that opens Choose Me Services, her mobile notary business in Chicago.</p><div class="orn-btns"><a class="btn btn-primary" href="#order">Get the ornament</a><a class="btn btn-ghost" href="https://ornaments.etreproductions.com" rel="noopener">Build your own ornament</a></div></div><figure style="margin:0"><img class="orn-img" src="/malika-ornament.jpg" alt="Clear acrylic cartoon ornament of Malika in a black blazer and leopard print blouse sitting on a red gift box that reads Malika, with a scan-me QR code" width="900" height="1200"></figure></div></section>
+<section class="orn-sec orn-order" id="order"><div class="wrap"><p class="orn-kick">A gift for everyone on your list</p><h2>Pick your pack.</h2><p class="orn-lede">Each ornament is about 3 inches, clear acrylic, cut to shape, with a red ribbon. The QR code is already set, so you can skip the QR link box at checkout.</p><div class="orn-packs"><div class="orn-pack"><h3>1 ornament</h3><div class="orn-amt">$29.99</div><a class="btn btn-ghost orn-btn" href="https://buy.stripe.com/8x26oHgU57ZEfRh6Kv53O02?client_reference_id=star_malika_one">Order</a></div><div class="orn-pack"><h3>2 ornaments</h3><div class="orn-amt">$54<small>$27 each</small></div><a class="btn btn-ghost orn-btn" href="https://buy.stripe.com/3cI14navH6VAcF5d8T53O03?client_reference_id=star_malika_two">Order</a></div><div class="orn-pack best"><h3>3 pack</h3><div class="orn-amt">$75<small>$25 each</small></div><a class="btn btn-primary orn-btn" href="https://buy.stripe.com/eVq8wP0V7bbQ7kLgl553O04?client_reference_id=star_malika_three">Order</a></div><div class="orn-pack"><h3>5 pack</h3><div class="orn-amt">$115<small>$23 each</small></div><a class="btn btn-ghost orn-btn" href="https://buy.stripe.com/bJeeVd5bneo29sT5Gr53O05?client_reference_id=star_malika_five">Order</a></div></div><p class="orn-fine">Printed in the USA and shipped with tracking. Secure checkout through Stripe. Last day to order for Christmas delivery: Dec 10.</p></div></section>
+<section class="orn-sec orn-own"><div class="wrap"><p class="orn-kick">Now make one of you</p><h2>Build your own ornament.</h2><p class="orn-lede">Upload a photo and see yourself as a cartoon ornament in about a minute. Free to try. Point your own scan-me QR code at a family video, your page, anything you want.</p><div class="orn-btns"><a class="btn btn-primary" href="https://ornaments.etreproductions.com" rel="noopener">Build your own ornament</a></div></div></section>
+</main>
+<footer>
+    <div class="wrap">
+      <div class="f-grid">
+        <div style="max-width: 320px;">
+          <div class="brand-mark" style="margin-bottom:14px;">
+            <div class="seal">CM</div>
+            <div class="brand-name">Choose Me Services</div>
+          </div>
+          <p>Professional mobile notary serving Chicagoland and the South Side. Bringing notary service right to your door.</p>
+          <span class="badge-owned">Black Woman–Owned Business</span>
+        </div>
+        <div class="f-contact">
+          <h4>Get in Touch</h4>
+          <a href="https://book.squareup.com/appointments/3lkk93l4jg1hsr/location/LD8N7G1JMHT05" target="_blank" rel="noopener">📅 Book an Appointment</a>
+          <a href="tel:+17089183335">📞 (708) 918-3335</a>
+          <a href="mailto:choosemeservices@gmail.com">✉️ choosemeservices@gmail.com</a>
+          <a href="/#">📍 Chicagoland &amp; South Side</a>
+        </div>
+        <div class="f-contact">
+          <h4>Hours</h4>
+          <a href="/#">Mon–Fri: 6 PM – 9 PM</a>
+          <a href="/#">Saturday: 10 AM – 4 PM</a>
+          <a href="/#">Sunday: 1 PM – 6 PM</a>
+        </div>
+      </div>
+      <div class="f-bottom">© 2026 Choose Me Services • Chicago, IL • Notary Public</div>
+    </div>
+  <p class="pp-foot" style="text-align:center;font-size:.85rem;opacity:.75;margin:14px 0 0"><a href="/privacy.html">Privacy policy</a></p>
+</footer>
+
+</body>
+</html>
